@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "ECommercePaymentSystem": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
